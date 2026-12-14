@@ -1,0 +1,151 @@
+/* Фирменные стили поверх Bootstrap */
+:root {
+  --brand-bg: #f4f1ea;
+  --brand-surface: #ffffff;
+  --brand-text: #2b312b;
+  --brand-muted: #5c665c;
+  --brand-primary: #2e4d38;
+  --brand-primary-dark: #1e3325;
+  --brand-border: #d1d6cd;
+  --brand-badge: #a0522d;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brand-text);
+  background-color: var(--brand-bg);
+  background-image: radial-gradient(var(--brand-border) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.brand-font {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: var(--brand-text) !important;
+}
+
+.nav-link {
+  color: var(--brand-text) !important;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.nav-link.active {
+  color: var(--brand-primary) !important;
+  border-bottom-color: var(--brand-primary);
+}
+
+.hero-custom {
+  padding: 80px 0;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(201, 139, 60, 0.25), transparent 35%),
+    linear-gradient(135deg, #f3e8d8, #fbf7ef);
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero-label,
+.product-category {
+  color: var(--brand-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+
+.btn-brand {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-primary-dark);
+  border-color: var(--brand-primary-dark);
+  color: #fff;
+}
+
+.btn-outline-brand {
+  color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  font-family: Arial, sans-serif;
+}
+
+.btn-outline-brand:hover {
+  background-color: var(--brand-primary);
+  color: #fff;
+}
+
+.book-card {
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(46, 77, 56, 0.12) !important;
+}
+
+.book-cover {
+  height: 340px;
+  object-fit: contain;
+  padding: 16px;
+  background-color: #fff;
+  transition: transform 0.4s ease;
+}
+
+.book-card:hover .book-cover {
+  transform: scale(1.04);
+}
+
+.book-cover-detail {
+  max-height: 560px;
+  object-fit: contain;
+  background: #fff;
+  padding: 16px;
+}
+
+.badge-hit {
+  background-color: var(--brand-badge);
+}
+
+.badge-new {
+  background-color: var(--brand-primary);
+}
+
+.modal-content {
+  border-radius: 12px;
+  border: 1px solid var(--brand-border);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(46, 77, 56, 0.1);
+  color: var(--brand-primary-dark);
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 77, 56, 0.25);
+}
+
+.site-footer {
+  background-color: var(--brand-bg);
+  border-top: 1px solid var(--brand-border);
+}
+
+@media (max-width: 576px) {
+  .book-cover {
+    height: 260px;
+  }
+}

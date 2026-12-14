@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задушевный книжный — книжная лавка</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Свой CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <nav class="navbar navbar-expand-lg sticky-top bg-light border-bottom">
+    <div class="container">
+      <a class="navbar-brand brand-font" href="index.html">Задушевный книжный</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Книга</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-custom">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-9">
+            <p class="hero-label mb-2">Книжная лавка</p>
+            <h1 class="hero-title brand-font mb-3">Книги, которые остаются с вами</h1>
+            <p class="text-secondary fs-5 mb-4">
+              Подбираем художественную литературу и детские книги. Поможем найти издание, которое захочется перечитывать.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-brand btn-lg" href="catalog.html">Перейти в каталог</a>
+              <a class="btn btn-outline-brand btn-lg" href="order.html">Оставить заявку</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container mt-4">
+      <div class="alert alert-success" role="alert">
+        <strong>Акция недели:</strong> при заказе от 1000 ₽ — фирменная закладка в подарок!
+      </div>
+    </div>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="brand-font mb-4">Почему «Задушевный книжный»</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Живая подборка</h3>
+                <p class="card-text text-secondary">Не просто полки с книгами, а рекомендации под настроение и запрос.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Проверенные издания</h3>
+                <p class="card-text text-secondary">Следим за качеством перевода и печати.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Помощь с выбором</h3>
+                <p class="card-text text-secondary">Можно оставить заявку, и мы предложим 2–3 варианта.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white border-top border-bottom">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+          <h2 class="brand-font m-0">Популярные книги</h2>
+          <a class="link-success" href="catalog.html">Весь каталог →</a>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 book-card shadow-sm border-0 position-relative">
+              <span class="badge badge-hit position-absolute top-0 start-0 m-3">Хит</span>
+              <img src="images/ponedel.jpg" class="card-img-top book-cover" alt="Понедельник начинается в субботу">
+              <div class="card-body d-flex flex-column">
+                <p class="product-category mb-1">Фантастика</p>
+                <h3 class="h5 card-title">Понедельник начинается в субботу</h3>
+                <p class="card-text text-secondary flex-grow-1">Стругацкие. Институт чародейства и волшебства.</p>
+                <p class="fw-bold fs-5 mb-3">790 ₽</p>
+                <a class="btn btn-brand w-100" href="product.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 book-card shadow-sm border-0 position-relative">
+              <span class="badge badge-new position-absolute top-0 start-0 m-3">Новинка</span>
+              <img src="images/sianie.jpg" class="card-img-top book-cover" alt="Сияние">
+              <div class="card-body d-flex flex-column">
+                <p class="product-category mb-1">Мистика</p>
+                <h3 class="h5 card-title">Сияние</h3>
+                <p class="card-text text-secondary flex-grow-1">Стивен Кинг. Отель «Оверлук» и безумие.</p>
+                <p class="fw-bold fs-5 mb-3">640 ₽</p>
+                <a class="btn btn-brand w-100" href="product.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 book-card shadow-sm border-0">
+              <img src="images/ledy.jpg" class="card-img-top book-cover" alt="Любовник леди Чаттерлей">
+              <div class="card-body d-flex flex-column">
+                <p class="product-category mb-1">Роман</p>
+                <h3 class="h5 card-title">Любовник леди Чаттерлей</h3>
+                <p class="card-text text-secondary flex-grow-1">Д. Г. Лоуренс. История запретной любви.</p>
+                <p class="fw-bold fs-5 mb-3">520 ₽</p>
+                <a class="btn btn-brand w-100" href="product.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="brand-font mb-4">Частые вопросы</h2>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Как оформить заказ?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Нажмите «Заказать книгу» на странице товара или перейдите в раздел «Заявка».
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Сколько стоит доставка?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                При заказе от 1500 ₽ доставка по городу бесплатная.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 mt-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <p class="m-0">© 2026 Ваш «Задушевный книжный». К читателю — с душой.</p>
+      <a class="link-dark text-decoration-none" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

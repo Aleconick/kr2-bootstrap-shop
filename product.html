@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Понедельник начинается в субботу — Задушевный книжный</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Свой CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <nav class="navbar navbar-expand-lg sticky-top bg-light border-bottom">
+    <div class="container">
+      <a class="navbar-brand brand-font" href="index.html">Задушевный книжный</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link active" href="product.html">Книга</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html" class="link-success">Главная</a></li>
+          <li class="breadcrumb-item"><a href="catalog.html" class="link-success">Каталог</a></li>
+          <li class="breadcrumb-item active">Понедельник начинается в субботу</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5 align-items-start">
+        <div class="col-12 col-md-5">
+          <img src="images/ponedel.jpg" alt="Понедельник начинается в субботу" class="img-fluid rounded shadow book-cover-detail w-100">
+        </div>
+        <div class="col-12 col-md-7">
+          <p class="product-category mb-1">Фантастика</p>
+          <h1 class="brand-font mb-2">Понедельник начинается в субботу</h1>
+          <p class="text-secondary mb-3">Автор: Аркадий и Борис Стругацкие</p>
+          <span class="badge badge-hit mb-3">Хит продаж</span>
+          <p class="fs-5 mb-4">
+            Молодой программист Александр Привалов случайно попадает в НИИ Чародейства и Волшебства, где магия изучается с научным подходом.
+          </p>
+          <p class="fs-2 fw-bold mb-4">790 ₽</p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-brand btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#orderModal">
+              Заказать книгу
+            </button>
+            <a class="btn btn-outline-brand btn-lg" href="order.html">Оформить заявку</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5">
+        <h2 class="brand-font mb-3">Характеристики и условия</h2>
+        <div class="accordion" id="specsAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#spec1">
+                Характеристики издания
+              </button>
+            </h2>
+            <div id="spec1" class="accordion-collapse collapse show" data-bs-parent="#specsAccordion">
+              <div class="accordion-body">
+                <table class="table table-striped mb-0">
+                  <tbody>
+                    <tr><th>Автор</th><td>Аркадий и Борис Стругацкие</td></tr>
+                    <tr><th>Издательство</th><td>АСТ</td></tr>
+                    <tr><th>Год выпуска</th><td>1965</td></tr>
+                    <tr><th>Страниц</th><td>320</td></tr>
+                    <tr><th>Переплёт</th><td>Твёрдый</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#spec2">
+                Доставка и оплата
+              </button>
+            </h2>
+            <div id="spec2" class="accordion-collapse collapse" data-bs-parent="#specsAccordion">
+              <div class="accordion-body">
+                Доставка курьером по городу — 1–2 дня. Оплата при получении или онлайн.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <p class="m-0">© 2026 Ваш «Задушевный книжный». Всегда с душой к читателю.</p>
+      <a class="link-dark text-decoration-none" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Модальное окно Bootstrap -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 brand-font">Заказать книгу</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <form action="#" method="post">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label" for="m-name">Ваше имя *</label>
+              <input class="form-control" id="m-name" name="name" type="text" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="m-email">E-mail *</label>
+              <input class="form-control" id="m-email" name="email" type="email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="m-phone">Телефон *</label>
+              <div class="input-group">
+                <span class="input-group-text">+7</span>
+                <input class="form-control" id="m-phone" name="phone" type="tel" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="m-comment">Комментарий</label>
+              <textarea class="form-control" id="m-comment" name="comment" rows="2"></textarea>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" id="m-consent" name="consent" type="checkbox" required>
+              <label class="form-check-label" for="m-consent">Я согласен на обработку данных *</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button class="btn btn-brand" type="submit">Отправить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

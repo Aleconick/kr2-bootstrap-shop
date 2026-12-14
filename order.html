@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оставить заявку — Задушевный книжный</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Свой CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <nav class="navbar navbar-expand-lg sticky-top bg-light border-bottom">
+    <div class="container">
+      <a class="navbar-brand brand-font" href="index.html">Задушевный книжный</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Книга</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8">
+          <div class="alert alert-info" role="alert">
+            Мы на связи ежедневно с 10:00 до 20:00.
+          </div>
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-md-5">
+              <h1 class="brand-font text-center mb-3">Оформить заявку</h1>
+              <form action="#" method="post">
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="u-name">Ваше имя *</label>
+                    <input class="form-control" id="u-name" name="name" type="text" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="u-email">E-mail *</label>
+                    <input class="form-control" id="u-email" name="email" type="email" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="u-phone">Телефон *</label>
+                    <div class="input-group">
+                      <span class="input-group-text">+7</span>
+                      <input class="form-control" id="u-phone" name="phone" type="tel" required>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="u-topic">Интересующая книга</label>
+                    <select class="form-select" id="u-topic" name="topic">
+                      <option value="">-- Выберите из списка --</option>
+                      <option value="ponedel">Понедельник начинается в субботу</option>
+                      <option value="sianie">Сияние</option>
+                      <option value="ledy">Любовник леди Чаттерлей</option>
+                      <option value="palata">Палата номер 6</option>
+                      <option value="alica">Алиса в Стране Чудес</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="u-comment">Комментарий</label>
+                    <textarea class="form-control" id="u-comment" name="comment" rows="3"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" id="u-consent" name="consent" type="checkbox" required>
+                      <label class="form-check-label" for="u-consent">Я согласен на обработку данных *</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-brand w-100 btn-lg" type="submit">Отправить заявку</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <p class="m-0">© 2026 Ваш «Задушевный книжный». К читателю — с душой.</p>
+      <a class="link-dark text-decoration-none" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
