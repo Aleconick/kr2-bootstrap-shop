@@ -6,6 +6,9 @@
 ## Описание проекта
 Многостраничный сайт книжного магазина «Задушевный книжный», переработанный с использованием Bootstrap 5.3.8. Фирменный стиль сохранён через собственный файл `css/style.css`.
 
+## Ссылка на опубликованный проект
+[GitHub Pages: https://aleconick.github.io/kr1-html-css-shop](https://aleconick.github.io/kr2-bootstrap-shop/)
+
 ## Используемый фреймворк
 Bootstrap 5.3.8.
 
